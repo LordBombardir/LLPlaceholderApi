@@ -8,7 +8,8 @@
     "description": "This mod is intended for developers who want to support multilingualism.",
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "library"
     ]
   },
   "variants": [
